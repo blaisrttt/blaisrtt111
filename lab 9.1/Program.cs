@@ -64,3 +64,4 @@ class Program
         wDef.Print();
     }
 }
+//средний 16 варик
