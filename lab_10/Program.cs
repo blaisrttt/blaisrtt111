@@ -100,3 +100,5 @@ class FirmEmployee : Worker
         return base.GetInfo() + "\nДолжность: " + position;
     }
 }
+
+//средний 16варик
