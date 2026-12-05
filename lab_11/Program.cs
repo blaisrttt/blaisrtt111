@@ -94,3 +94,4 @@ class PartyHistory : Party
                $"Qp = {Q():F2}";
     }
 }
+//varik 16 baza
